@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Desempenho</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+
+<body>
+    <main class="cartao">
+
+        <p class="etiqueta">Seu Desempenho Mensal</p>
+
+        <h1>Olá, {{NOME}}!</h1>
+
+        <p>
+            {{FOCO}} · Treino {{TREINO}} ·
+            Matrícula {{MATRICULA}}
+        </p>
+
+        <section class="resumo">
+
+            <div class="indicador">
+                Total de exercícios
+                <strong>{{TOTAL}}</strong>
+            </div>
+
+            <div class="indicador">
+                Total de séries
+                <strong>{{SERIES}}</strong>
+            </div>
+
+            <div class="indicador">
+                Total de repetições
+                <strong>{{REPETICOES}}</strong>
+            </div>
+
+        </section>
+
+        <h2>Meu Treino</h2>
+
+        <div class="tabela">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Exercício</th>
+                        <th>Séries</th>
+                        <th>Repetições</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {{EXERCICIO}}
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <a class="botao" href="/">Voltar ao login</a>
+
+    </main>
+</body>
+</html>

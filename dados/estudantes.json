@@ -1,0 +1,79 @@
+[
+    {
+        "matricula": "202601",
+        "senha": "123456",
+        "nome": "Mariana Silva",
+        "foco": "Emagrecer",
+        "treino": 4,
+        "exercicio": [
+            {
+                "exercicio": "Agachamento",
+                "series": 8.5,
+                "repeticoes": 9
+                
+            },
+            {
+                "exercicio": "Supino",
+                "series": 7.5,
+                "repeticoes": 8
+                
+            },
+            {
+                "exercicio": "Legue press",
+                "series": 9,
+                "repeticoes": 9.5
+                
+            }
+        ]
+    },
+    {
+        "matricula": "202602",
+        "senha": "654321",
+        "nome": "Pedro Henrique",
+        "foco": "Ganhar massa muscular",
+        "treino": 4,
+        "exercicio": [
+            {
+                "exercicio": "Flexao",
+                "series": 6,
+                "repeticoes": 6
+            },
+            {
+                "exercicio": "Abidominal",
+                "series": 9,
+                "repeticoes": 2
+            },
+            {
+            "exercicio": "Remada",
+                "series": 8,
+                "repeticoes": 4
+            }
+        ]
+    },
+    {
+        "matricula": "202603",
+        "senha": "ana123",
+        "nome": "Ana Costa",
+        "foco": "Ganhar massa muscular",
+        "treino": 9,
+        "exercicio": [
+            {
+                "exercicio": "Panturrllha",
+                "series": 10,
+                "repeticoes": 0
+            },
+            { 
+
+                "exercicio": "Agachamento",
+                "series": 7,
+                "repeticoes": 3
+            },
+            {  
+                "exercicio": "Puxada",
+                "series": 7,
+                "repeticoes": 3
+             
+            }    
+        ]
+    }
+]
