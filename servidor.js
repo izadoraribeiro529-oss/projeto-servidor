@@ -1,7 +1,6 @@
 
 const http = require("node:http");
 const fs = require("node:fs");
-const path = require("node:path");
 
 function enviarArquivo(resposta, arquivo, tipo, status = 200) {
     const caminho = path.join(__dirname, arquivo);
@@ -17,7 +16,7 @@ function enviarArquivo(resposta, arquivo, tipo, status = 200) {
 
 function carregarEstudantes() {
     const texto = fs.readFileSync(
-        path.join(__dirname, "dados", "estudantes.json"),
+        path.join(__dirname, "/dados/estudantes.json"),
         "utf-8"
     );
 
