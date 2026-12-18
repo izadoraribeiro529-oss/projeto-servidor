@@ -77,7 +77,7 @@ function gerarPortal(estudante) {
     }
 
     const htmlOriginal = fs.readFileSync(
-        path.join(__dirname, "paginas", "portal.html"),
+        path.join(__dirname, "/paginas/portal.html"),
         "utf-8"
     );
 
